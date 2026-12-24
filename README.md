@@ -4,7 +4,7 @@ Android-app för 360-bilder: guidad fotografering, hopfogning direkt i mobilen, 
 
 Här finns bara den färdiga appen, inte källkoden.
 
-- **Ladda ner:** [panorama.apk](https://github.com/bulgakovv1/panorama-app/releases/latest/download/panorama.apk)
+- **Ladda ner:** [panorama.apk](https://github.com/bulgakovv1/panorama-app/raw/apk/panorama.apk)
 - **Kräver:** Android 10 eller senare, 64-bitars mobil med gyroskop
 - **Uppdateringar:** appen säger själv till när en ny version finns
 
