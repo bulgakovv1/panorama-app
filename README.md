@@ -1,4 +1,4 @@
-# Panorama
+# Rondo 360
 
 Android-app för 360-bilder: guidad fotografering, hopfogning direkt i mobilen, 360-visare och karta.
 
