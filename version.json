@@ -1,0 +1,11 @@
+{
+ "versionCode": 89,
+ "versionName": "0.1.89",
+ "size": 79014253,
+ "sha256": "678d4ab98f0a2ca1538bc0597cff39f7cb4f11dfa004e68aaee9dfb15c8862f6",
+ "file": "panorama-89.apk",
+ "notes": {
+  "sv": "Svep med HDR: ljusa och mörka bilder tas medan du vrider dig. En gul linje visar hur långt upp eller ner du ska vinkla telefonen. HDR-bilder sätts ihop snabbare.",
+  "en": "Sweep with HDR: bright and dark photos are taken while you turn. A yellow line shows how far to tilt the phone up or down. HDR photos are put together faster."
+ }
+}
